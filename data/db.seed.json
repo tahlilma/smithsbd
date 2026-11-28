@@ -82,47 +82,47 @@
  "heroSlides": [
   {
    "brand": "Astoria",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Astoria.jpg",
+   "image": "/banners/astoria.jpg",
    "href": "/brand/astoria"
   },
   {
    "brand": "Victoria Arduino",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Victoria-Arduino.jpg",
+   "image": "/banners/victoria-arduino.jpg",
    "href": "/brand/victoria-arduino"
   },
   {
    "brand": "Faema",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Faema.jpg",
+   "image": "/banners/faema.jpg",
    "href": "/brand/faema"
   },
   {
    "brand": "Gaggia",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Gaggia.jpg",
+   "image": "/banners/gaggia.jpg",
    "href": "/brand/gaggia"
   },
   {
    "brand": "ROK",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/ROK.jpg",
+   "image": "/banners/rok.jpg",
    "href": "/brand/rok"
   },
   {
    "brand": "Mazzer",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Mazzer.jpg",
+   "image": "/banners/mazzer.jpg",
    "href": "/brand/mazzer"
   },
   {
    "brand": "Fiorenzato",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Fiorenzato.jpg",
+   "image": "/banners/fiorenzato.jpg",
    "href": "/brand/fiorenzato"
   },
   {
    "brand": "JTC",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/JTC.jpg",
+   "image": "/banners/jtc.jpg",
    "href": "/brand/jtc"
   },
   {
    "brand": "DaVinci Gourmet",
-   "image": "https://smithsbd.com/wp-content/uploads/2025/12/Davinci-2.jpg",
+   "image": "/banners/davinci-gourmet.jpg",
    "href": "/brand/davinci-gourmet"
   },
   {
@@ -146,7 +146,7 @@
    "slug": "astoria",
    "name": "Astoria",
    "country": "Italy",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Astoria.jpg",
+   "banner": "/banners/astoria.jpg",
    "official": true,
    "story": "Discover the excellence of Astoria espresso machines, renowned for their Italian craftsmanship, innovative technology, and reliable performance. Designed to meet the demands of professional cafés, restaurants, and coffee enthusiasts, Astoria machines deliver consistent brewing results and dependable performance. At Smith’s, we are proud to be the Authorized Distributor of Astoria in Bangladesh, providing authentic products, professional guidance, installation support, and reliable after-sales service.",
    "order": 0,
@@ -156,7 +156,7 @@
    "slug": "victoria-arduino",
    "name": "Victoria Arduino",
    "country": "Italy",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Victoria-Arduino.jpg",
+   "banner": "/banners/victoria-arduino.jpg",
    "official": true,
    "story": "Elevate your coffee brewing experience with Victoria Arduino coffee grinders, renowned for their precision, performance, and Italian craftsmanship. Designed for professional cafés and coffee enthusiasts, Victoria Arduino grinders deliver consistent grinding and exceptional reliability. At Smith’s, we are proud to be the Authorized Distributor of Victoria Arduino in Bangladesh, offering authentic products backed by professional support and dependable after-sales service.",
    "order": 1,
@@ -166,7 +166,7 @@
    "slug": "faema",
    "name": "Faema",
    "country": "Italy",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Faema.jpg",
+   "banner": "/banners/faema.jpg",
    "official": true,
    "story": "Experience the precision and heritage of Faema espresso machines, celebrated worldwide for their iconic Italian design and cutting-edge brewing technology. Designed for high-performance commercial environments and serious coffee professionals, Faema machines deliver exceptional espresso quality, reliability, and consistency. At Smith’s, we are proud to be the Authorized Distributor of Faema in Bangladesh, providing authentic products, expert consultation, professional installation, and dependable after-sales service.",
    "order": 2,
@@ -176,7 +176,7 @@
    "slug": "gaggia",
    "name": "Gaggia",
    "country": "Italy",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Gaggia.jpg",
+   "banner": "/banners/gaggia.jpg",
    "official": true,
    "story": "Experience the excellence of Gaggia espresso machines, renowned for their Italian craftsmanship and innovative technology. At SmithsBD.com, we offer a curated selection of Gaggia machines, perfect for both commercial establishments and passionate home baristas in Bangladesh.",
    "order": 3,
@@ -226,7 +226,7 @@
    "slug": "rok",
    "name": "ROK",
    "country": "United Kingdom",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/ROK.jpg",
+   "banner": "/banners/rok.jpg",
    "official": true,
    "story": "Experience the art of manual espresso brewing with ROK coffee machines, renowned for their eco-friendly design and hands-on approach. At SmithsBD.com, we offer a curated selection of ROK machines, perfect for coffee enthusiasts and professionals in Bangladesh.",
    "order": 8,
@@ -266,7 +266,7 @@
    "slug": "mazzer",
    "name": "Mazzer",
    "country": "Italy",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Mazzer.jpg",
+   "banner": "/banners/mazzer.jpg",
    "official": true,
    "story": "Elevate your coffee brewing experience with our curated selection of Mazzer coffee grinders at SmithsBD.com. Renowned for their precision and durability, Mazzer grinders are the choice of professionals and enthusiasts worldwide.",
    "order": 12,
@@ -276,7 +276,7 @@
    "slug": "fiorenzato",
    "name": "Fiorenzato",
    "country": "Italy",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Fiorenzato.jpg",
+   "banner": "/banners/fiorenzato.jpg",
    "official": true,
    "story": "Fiorenzato is a renowned Italian grinder brand known for precision engineering, durability, and consistency. Designed for professional cafés and high-volume coffee environments, Fiorenzato grinders deliver uniform grinding with advanced burr technology and intuitive controls. At Smith’s, we are proud to be the Authorized Distributor of Fiorenzato in Bangladesh, providing authentic products, professional consultation, setup support, and reliable after-sales service.",
    "order": 13,
@@ -336,7 +336,7 @@
    "slug": "jtc",
    "name": "JTC",
    "country": "Hong Kong",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/JTC.jpg",
+   "banner": "/banners/jtc.jpg",
    "official": true,
    "story": "Elevate your beverage preparation with our curated selection of commercial blenders at SmithsBD.com. Designed for efficiency and durability, our blenders are perfect for cafes, restaurants, and home use.",
    "order": 19,
@@ -346,7 +346,7 @@
    "slug": "davinci-gourmet",
    "name": "DaVinci Gourmet",
    "country": "United States",
-   "banner": "https://smithsbd.com/wp-content/uploads/2025/12/Davinci-2.jpg",
+   "banner": "/banners/davinci-gourmet.jpg",
    "official": true,
    "story": "Discover the finest DaVinci Gourmet products in Bangladesh at Smith's. Our collection features a wide range of syrups, sauces, and beverage mixes, perfect for elevating your coffee, cocktails, and culinary creations. Crafted with high-quality ingredients, DaVinci Gourmet ensures authentic taste and consistency in every product. Whether you're a barista, mixologist, or home enthusiast, our selection caters to all your flavoring needs. Shop now and bring exceptional taste to every sip and bite with DaVinci Gourmet's premium offerings.",
    "order": 20,

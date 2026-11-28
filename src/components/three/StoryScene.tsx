@@ -5,7 +5,8 @@ import { Environment, PerformanceMonitor } from "@react-three/drei";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { BlobShadow, Bottle, Cup, EspressoMachine, GRINDER_MOUTH, Grinder, makeBeanGeometry, useMaterials } from "./models";
-import { story, STAGES, type HeroModel } from "./state";
+import { story, STAGES } from "./state";
+import { BannerStage, bannerFrame } from "./BannerStage";
 
 type Pose = { p: [number, number, number]; r: [number, number, number]; s: number };
 const OFF_L: Pose = { p: [-6, -0.4, -1.5], r: [0, 1.2, 0], s: 0.8 };
@@ -14,7 +15,7 @@ const OFF_D: Pose = { p: [0.8, -4.5, 0], r: [0, 0.6, 0], s: 0.8 };
 const OFF_DL: Pose = { p: [-0.8, -4.5, 0], r: [0, -0.6, 0], s: 0.8 };
 
 // one pose per stage, per object (0 brand hero · 1 machines · 2 grinders · 3 beans · 4 flavours).
-// Stage 0 is handled by HERO below: whichever object stands in for the active brand takes the hero spot.
+// Stage 0 belongs to the brands' own banner (BannerStage); the products enter from chapter 01.
 const POSES: Record<"machine" | "grinder" | "cup" | "bottles", Pose[]> = {
   // objects stay on one side while their copy sits on the other, so nothing crosses the text
   machine: [
@@ -29,17 +30,7 @@ const POSES: Record<"machine" | "grinder" | "cup" | "bottles", Pose[]> = {
   bottles: [OFF_DL, OFF_DL, OFF_DL, OFF_DL, { p: [-1.2, -0.85, 0.2], r: [0, 0.35, 0], s: 1 }],
 };
 
-/** The hero spot (right of the brand copy) for each object that can represent a brand. */
-const HERO: Record<HeroModel, Pose> = {
-  machine: { p: [1.25, -0.5, 0], r: [0.06, -0.5, 0], s: 0.94 },
-  grinder: { p: [1.35, -0.78, 0.3], r: [0.05, -0.55, 0], s: 0.98 },
-  bottles: { p: [1.3, -0.85, 0.25], r: [0, -0.35, 0], s: 1.05 },
-};
-const MODEL_OF: Record<keyof typeof POSES, HeroModel | null> = { machine: "machine", grinder: "grinder", bottles: "bottles", cup: null };
-const SMITHS_BLUE = new THREE.Color("#0a4a94");
-
 const ease = (t: number) => t * t * (3 - 2 * t);
-const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
 // phones: centre the on-stage poses but leave off-stage ones off-screen
 const squash = (x: number, narrow: boolean) => (narrow && Math.abs(x) < 4 ? x * 0.15 : x);
 
@@ -96,56 +87,19 @@ function Rig({ children }: { children: React.ReactNode }) {
 function Animated({ which, children }: { which: keyof typeof POSES; children: React.ReactNode }) {
   const ref = useRef<THREE.Group>(null);
   const smooth = useRef(0);
-  const presence = useRef(which === "machine" ? 1 : 0);
   const narrow = useNarrow();
-  const heroP = useMemo(() => new THREE.Vector3(), []);
-  const below = useMemo(() => new THREE.Vector3(), []);
   useFrame((state, dt) => {
     const o = ref.current;
     if (!o) return;
     smooth.current = THREE.MathUtils.damp(smooth.current, story.stage, 6, dt);
     const { p, r, s } = sample(POSES[which], smooth.current, narrow);
-    let rx = r[0];
-    let ry = r[1];
-    let sc = s;
-    const model = MODEL_OF[which];
-    if (model) {
-      // brand swaps on the hero: the outgoing object sinks out of frame and the incoming one rises in, turning as it lands
-      presence.current = THREE.MathUtils.damp(presence.current, story.hero.model === model ? 1 : 0, 3.2, dt);
-      const pr = easeOut(presence.current);
-      const h = HERO[model];
-      heroP.set(squash(h.p[0], narrow), h.p[1], h.p[2]);
-      below.copy(heroP).setY(h.p[1] - 4.4);
-      heroP.lerpVectors(below, heroP, pr);
-      // how much the hero still owns the stage. Objects not standing in for the brand stay parked below the frame
-      // until the story has moved on (then they jump, unseen, to their off-screen chapter pose) so they never cross the copy.
-      const next = POSES[which][1];
-      const offInChapter1 = Math.abs(next.p[0]) > 4 || next.p[1] < -4;
-      const w = presence.current > 0.02 || !offInChapter1 ? ease(THREE.MathUtils.clamp(1 - smooth.current, 0, 1)) : smooth.current < 1 ? 1 : 0;
-      p.lerp(heroP, w);
-      rx = THREE.MathUtils.lerp(rx, h.r[0], w);
-      ry = THREE.MathUtils.lerp(ry, h.r[1] + (1 - pr) * 1.4, w);
-      sc = THREE.MathUtils.lerp(sc, h.s, w);
-    }
     o.position.copy(p);
     const idle = Math.sin(state.clock.elapsedTime * 0.6) * 0.035;
-    o.rotation.set(rx, ry + idle, r[2]);
-    o.scale.setScalar(sc);
+    o.rotation.set(r[0], r[1] + idle, r[2]);
+    o.scale.setScalar(s);
     o.visible = p.y > -4.2 && Math.abs(p.x) < 5.8;
   });
   return <group ref={ref}>{children}</group>;
-}
-
-/** The lacquer wears the hero brand’s finish (Astoria red, Faema black…) and returns to Smith’s blue as the story starts. */
-function BrandFinish({ material }: { material: THREE.MeshPhysicalMaterial }) {
-  const target = useMemo(() => new THREE.Color(), []);
-  const brand = useMemo(() => new THREE.Color(), []);
-  useFrame((_, dt) => {
-    const w = ease(THREE.MathUtils.clamp(1 - story.stage, 0, 1));
-    target.copy(SMITHS_BLUE).lerp(brand.set(story.hero.color), w);
-    material.color.lerp(target, 1 - Math.exp(-dt * 4));
-  });
-  return null;
 }
 
 /**
@@ -183,7 +137,6 @@ function Beans({ geo, mat, count = 90 }: { geo: THREE.BufferGeometry; mat: THREE
 
   const anchors = useMemo(
     () => ({
-      hero: Object.fromEntries((Object.keys(HERO) as HeroModel[]).map((k) => [k, new THREE.Vector3(squash(HERO[k].p[0], narrow), HERO[k].p[1], HERO[k].p[2])])) as Record<HeroModel, THREE.Vector3>,
       m1: at("machine", 1, narrow),
       g2: at("grinder", 2, narrow),
       c3: at("cup", 3, narrow),
@@ -193,6 +146,7 @@ function Beans({ geo, mat, count = 90 }: { geo: THREE.BufferGeometry; mat: THREE
   );
 
   const dummy = useMemo(() => new THREE.Object3D(), []);
+  const toLocal = useMemo(() => new THREE.Matrix4(), []);
   const A = useMemo(() => new THREE.Vector3(), []);
   const B = useMemo(() => new THREE.Vector3(), []);
 
@@ -202,10 +156,21 @@ function Beans({ geo, mat, count = 90 }: { geo: THREE.BufferGeometry; mat: THREE
     const bob = Math.sin(t * 0.7 + k.a * 3) * 0.06;
     switch (stage) {
       case 0: {
-        // orbit whichever object stands in for the hero brand
-        const p = anchors.hero[story.hero.model];
-        const ang = k.a + t * 0.07 * k.sp;
-        out.set(p.x + Math.cos(ang) * (0.8 + k.r * 0.65), p.y + 0.8 + (k.y - 0.5) * 2.5 + bob, p.z + Math.sin(ang) * (1.2 + k.r * 1.1));
+        // a layered field around the banner pane: some beans drift in front of it, the rest float behind,
+        // visible only where they clear its edges. Built in world space, then brought into the rig's space.
+        const F = bannerFrame;
+        const front = k.r < 0.36;
+        const u = front ? 0.2 + (k.a / (Math.PI * 2)) * 1.05 : (k.a / (Math.PI * 2)) * 2.6 - 1.3;
+        // keep clear of the brand rail below the pane and most of the intro copy above it
+        const v = front ? (k.y * 2 - 1) * 1.05 : -1.12 + k.y * 2.65;
+        const drift = Math.sin(t * 0.12 * k.sp + k.a) * 0.05;
+        const depth = front ? 0.25 + k.sp * 0.55 : -(0.35 + k.r * 1.5);
+        out
+          .copy(F.center)
+          .addScaledVector(F.right, (u + drift) * F.halfW)
+          .addScaledVector(F.up, v * F.halfH + bob)
+          .addScaledVector(F.toCamera, depth)
+          .applyMatrix4(toLocal);
         return 1;
       }
       case 1: {
@@ -251,6 +216,7 @@ function Beans({ geo, mat, count = 90 }: { geo: THREE.BufferGeometry; mat: THREE
     const m = mesh.current;
     if (!m) return;
     smooth.current = THREE.MathUtils.damp(smooth.current, story.stage, 3.5, dt);
+    if (m.parent) toLocal.copy(m.parent.matrixWorld).invert();
     const st = smooth.current;
     const i0 = Math.min(Math.floor(st), STAGES - 2);
     const f = ease(THREE.MathUtils.clamp(st - i0, 0, 1));
@@ -262,7 +228,9 @@ function Beans({ geo, mat, count = 90 }: { geo: THREE.BufferGeometry; mat: THREE
       const k = seeds[i];
       dummy.position.copy(A);
       dummy.rotation.set(k.rx + t * 0.35 * k.sp, k.ry + t * 0.25, k.rx * 0.5);
-      dummy.scale.setScalar(0.07 * k.sz * THREE.MathUtils.lerp(sa, sb, f));
+      // beans in front of the hero pane sit close to the lens, so they are drawn smaller to stay in proportion
+      const near = i0 === 0 && k.r < 0.36 ? THREE.MathUtils.lerp(0.62, 1, f) : 1;
+      dummy.scale.setScalar(0.07 * k.sz * near * THREE.MathUtils.lerp(sa, sb, f));
       dummy.updateMatrix();
       m.setMatrixAt(i, dummy.matrix);
     }
@@ -282,9 +250,8 @@ function Portafilter({ target }: { target: React.RefObject<THREE.Group | null> }
   return null;
 }
 
-function Scene({ mobile }: { mobile: boolean }) {
+function Scene({ mobile, banners, onBanner }: { mobile: boolean; banners: string[]; onBanner?: () => void }) {
   const m = useMaterials();
-  useMemo(() => m.lacquer.color.set(story.hero.color), [m]);
   const beanGeo = useMemo(() => makeBeanGeometry(), []);
   const pf = useRef<THREE.Group>(null);
   return (
@@ -293,7 +260,7 @@ function Scene({ mobile }: { mobile: boolean }) {
       <Environment files="/hdri/studio.hdr" environmentIntensity={1.05} />
       <directionalLight position={[3, 5, 4]} intensity={1.1} />
       <directionalLight position={[-3, 2, -3]} intensity={0.5} color="#cfe3f5" />
-      <BrandFinish material={m.lacquer} />
+      {banners.length > 0 && <BannerStage urls={banners} onReady={onBanner} />}
       <Rig>
         <Animated which="machine">
           <EspressoMachine m={m} portafilter={pf} />
@@ -307,9 +274,9 @@ function Scene({ mobile }: { mobile: boolean }) {
         </Animated>
         <Animated which="bottles">
           <BlobShadow w={2.2} d={1.4} opacity={0.5} />
-          <Bottle m={m} liquid="#b3122e" name="Raspberry" sub="DAVINCI GOURMET" position={[-0.55, 0, -0.2]} rotation={[0, 0.25, 0]} />
-          <Bottle m={m} liquid="#a8601e" name="Caramel" sub="DAVINCI GOURMET" position={[0, 0, 0.25]} />
-          <Bottle m={m} liquid="#e8d9a0" name="Lychee" sub="DAVINCI GOURMET" position={[0.55, 0, -0.2]} rotation={[0, -0.25, 0]} />
+          <Bottle m={m} liquid="#b3122e" name="Raspberry" sub="FLAVOURED SYRUP" position={[-0.55, 0, -0.2]} rotation={[0, 0.25, 0]} />
+          <Bottle m={m} liquid="#a8601e" name="Caramel" sub="FLAVOURED SYRUP" position={[0, 0, 0.25]} />
+          <Bottle m={m} liquid="#e8d9a0" name="Lychee" sub="FLAVOURED SYRUP" position={[0.55, 0, -0.2]} rotation={[0, -0.25, 0]} />
         </Animated>
         <Beans geo={beanGeo} mat={m.beanTinted} count={mobile ? 54 : 90} />
       </Rig>
@@ -321,7 +288,7 @@ function Scene({ mobile }: { mobile: boolean }) {
  * active=false (scrolled past the story) stops the render loop entirely.
  * PerformanceMonitor drops the pixel ratio when the device can't hold the frame rate.
  */
-export default function StoryCanvas({ onReady, active = true }: { onReady?: () => void; active?: boolean }) {
+export default function StoryCanvas({ onReady, active = true, banners = [], onBanner }: { onReady?: () => void; active?: boolean; banners?: string[]; onBanner?: () => void }) {
   const [mobile] = useState(() => typeof window !== "undefined" && window.innerWidth < 768);
   const max = mobile ? 1.25 : 1.6;
   const [dpr, setDpr] = useState(max);
@@ -340,7 +307,7 @@ export default function StoryCanvas({ onReady, active = true }: { onReady?: () =
     >
       <PerformanceMonitor onDecline={() => setDpr(1)} onIncline={() => setDpr(max)} flipflops={3} onFallback={() => setDpr(1)} />
       <Suspense fallback={null}>
-        <Scene mobile={mobile} />
+        <Scene mobile={mobile} banners={banners} onBanner={onBanner} />
       </Suspense>
     </Canvas>
   );

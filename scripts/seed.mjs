@@ -216,7 +216,8 @@ const brands = brandDefs.map(([slug, name, country, catSlugsB, banner]) => {
     slug,
     name,
     country,
-    banner: banner ? U + banner : null,
+    // served locally: the 3D hero samples them as WebGL textures, which needs same-origin images
+    banner: banner ? "/banners/" + slug + ".jpg" : null,
     logo: LOGOS[slug] ?? null,
     official: !!banner,
     story: c ? text(c.description) : "",

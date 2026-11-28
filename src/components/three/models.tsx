@@ -2,7 +2,7 @@
 
 import { forwardRef, useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
-import { RoundedBox, useTexture } from "@react-three/drei";
+import { RoundedBox } from "@react-three/drei";
 
 /* ───────────── shared materials (tuned for the studio HDRI in public/hdri) ───────────── */
 export function useMaterials() {
@@ -11,7 +11,8 @@ export function useMaterials() {
     const glass = (tint: string, opacity: number) =>
       new THREE.MeshPhysicalMaterial({ color: tint, metalness: 0, roughness: 0.04, transparent: true, opacity, clearcoat: 1, clearcoatRoughness: 0.02, envMapIntensity: 1.6, depthWrite: false, side: THREE.DoubleSide });
     return {
-      lacquer: new THREE.MeshPhysicalMaterial({ color: "#0a4a94", metalness: 0.45, roughness: 0.16, clearcoat: 1, clearcoatRoughness: 0.03 }),
+      // neutral, unbranded finish: Smith’s resells the world’s machines, it doesn’t make them
+      lacquer: new THREE.MeshPhysicalMaterial({ color: "#16181c", metalness: 0.35, roughness: 0.18, clearcoat: 1, clearcoatRoughness: 0.03 }),
       navy: new THREE.MeshPhysicalMaterial({ color: "#0b1f3a", metalness: 0.3, roughness: 0.25, clearcoat: 1, clearcoatRoughness: 0.08 }),
       chrome: new THREE.MeshStandardMaterial({ color: "#ffffff", metalness: 1, roughness: 0.045 }),
       brushed: new THREE.MeshPhysicalMaterial({ color: "#d9dde2", metalness: 1, roughness: 0.26, anisotropy: 0.75, anisotropyRotation: Math.PI / 2 }),
@@ -25,7 +26,7 @@ export function useMaterials() {
       smoke: glass("#e6ebf0", 0.22),
       bean: new THREE.MeshPhysicalMaterial({ color: "#4a2a17", roughness: 0.38, clearcoat: 0.35, clearcoatRoughness: 0.35 }),
       // white base so per-instance roast colours show through unchanged
-      beanTinted: new THREE.MeshPhysicalMaterial({ color: "#ffffff", roughness: 0.38, clearcoat: 0.35, clearcoatRoughness: 0.35 }),
+      beanTinted: new THREE.MeshPhysicalMaterial({ color: "#ffffff", roughness: 0.5, clearcoat: 0.15, clearcoatRoughness: 0.5 }),
       beanFill: new THREE.MeshStandardMaterial({ color: "#3a2213", roughness: 0.55 }),
     };
   }, []);
@@ -186,23 +187,6 @@ export function Cup({ m, ...props }: { m: Mats } & React.ComponentProps<"group">
   );
 }
 
-/** The real Smith's wordmark on a navy enamel plate. */
-function Badge({ m, w = 0.6, ...props }: { m: Mats; w?: number } & React.ComponentProps<"group">) {
-  const logo = useTexture("/brand/smiths-logo-white.png");
-  logo.colorSpace = THREE.SRGBColorSpace;
-  logo.anisotropy = 8;
-  const h = w / (1300 / 572);
-  return (
-    <group {...props}>
-      <RoundedBox args={[w + 0.08, h + 0.05, 0.012]} radius={0.006} material={m.navy} />
-      <mesh position={[0, 0, 0.0075]}>
-        <planeGeometry args={[w, h]} />
-        <meshStandardMaterial map={logo} transparent alphaTest={0.02} metalness={0.7} roughness={0.2} color="#ffffff" />
-      </mesh>
-    </group>
-  );
-}
-
 function Gauge({ m, ...props }: { m: Mats } & React.ComponentProps<"group">) {
   const dial = useCanvas(
     256,
@@ -321,7 +305,6 @@ export const EspressoMachine = forwardRef<THREE.Group, { m: Mats; portafilter?: 
         <mesh position={[0, 0.125, 0.5]} material={m.chrome}>
           <boxGeometry args={[2.34, 0.012, 0.02]} />
         </mesh>
-        <Badge m={m} w={0.46} position={[0, 0.23, 0.556]} />
 
         {/* drip tray: steel pan with a fine grill */}
         <RoundedBox args={[2.08, 0.05, 0.66]} radius={0.015} position={[0, 0.365, 0.2]} material={m.brushed} />
@@ -632,7 +615,7 @@ export function Bottle({ m, liquid, name, sub, ...props }: { m: Mats; liquid: st
       g.fillText(name, 160, 160);
       g.fillStyle = "#0d54a1";
       g.font = "500 18px monospace";
-      g.fillText("750 ML · FLAVOURED SYRUP", 160, 270);
+      g.fillText("750 ML", 160, 270);
     },
     [name, sub],
   );

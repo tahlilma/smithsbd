@@ -88,33 +88,11 @@ export default function Home() {
     },
   ];
 
-  // the brand stage: each official-distributor brand, the 3D object that stands in for it, and the finish it wears
-  const HERO: [string, HeroBrand["model"], string][] = [
-    ["astoria", "machine", "#a3161f"],
-    ["victoria-arduino", "machine", "#e9e3d7"],
-    ["faema", "machine", "#17191d"],
-    ["gaggia", "machine", "#c3c8cf"],
-    ["mazzer", "grinder", "#17191d"],
-    ["fiorenzato", "grinder", "#7d1c22"],
-    ["davinci-gourmet", "bottles", "#0a4a94"],
-  ];
-  const firstSentence = (t: string) => (t.match(/^[^.!?]+[.!?]/)?.[0] ?? t).replace(/\s+/g, " ").trim();
-  const heroBrands: HeroBrand[] = HERO.map(([slug, model, color]) => {
-    const b = brandBy(slug);
-    if (!b?.banner) return null;
-    return {
-      slug,
-      name: b.name,
-      href: "/brand/" + slug,
-      logo: b.logo,
-      banner: b.banner,
-      country: b.country,
-      line: firstSentence(b.story) || `${b.name} equipment, imported, installed and serviced in Bangladesh by Smith’s.`,
-      count: all.filter((p) => p.brand === slug).length,
-      model,
-      color,
-    };
-  }).filter((x): x is HeroBrand => !!x);
+  // the brand stage: the official-distributor banners, in the order the original site ran them
+  const heroBrands: HeroBrand[] = ["astoria", "victoria-arduino", "faema", "gaggia", "mazzer", "fiorenzato", "rok", "jtc", "davinci-gourmet"]
+    .map(brandBy)
+    .filter((x): x is NonNullable<typeof x> => !!x?.banner)
+    .map((x) => ({ slug: x.slug, name: x.name, href: "/brand/" + x.slug, logo: x.logo, banner: x.banner!, country: x.country, count: all.filter((p) => p.brand === x.slug).length }));
 
   // every brand we carry, for the logo wall
   const wall = db.brands
