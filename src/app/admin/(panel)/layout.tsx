@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/auth";
-import { readDB } from "@/lib/db";
+import { isReadOnly, readDB } from "@/lib/db";
 import { Logo } from "@/components/Logo";
 import { adminLogout } from "../actions";
 import { AdminNav } from "./AdminNav";
@@ -36,7 +36,14 @@ export default async function PanelLayout({ children }: { children: React.ReactN
           </form>
         </div>
       </aside>
-      <main className="min-w-0 px-5 py-8 lg:px-10">{children}</main>
+      <main className="min-w-0 px-5 py-8 lg:px-10">
+        {isReadOnly() && (
+          <p role="status" className="mb-6 border-l-2 border-warn bg-white px-4 py-3 text-[14px]">
+            <strong>Showcase mode.</strong> This deployment is read-only (<code>SHOWCASE=true</code>): you can browse everything, but saves are switched off.
+          </p>
+        )}
+        {children}
+      </main>
     </div>
   );
 }

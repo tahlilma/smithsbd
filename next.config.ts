@@ -62,6 +62,8 @@ const legacy: [string, string][] = [
 
 const nextConfig: NextConfig = {
   trailingSlash: false,
+  // the store is read from disk at runtime; make sure serverless bundles carry the catalogue snapshot
+  outputFileTracingIncludes: { "/*": ["./data/db.seed.json"] },
   images: { unoptimized: true },
   async redirects() {
     return legacy.map(([source, destination]) => ({ source, destination, permanent: true }));

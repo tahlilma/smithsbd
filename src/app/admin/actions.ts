@@ -2,11 +2,13 @@
 
 import { redirect } from "next/navigation";
 import { ADMIN_COOKIE, checkAdminPassword, clearSession, isAdmin, setSession } from "@/lib/auth";
-import { writeDB } from "@/lib/db";
+import { isReadOnly, writeDB } from "@/lib/db";
 import type { Brand, Category, Course, EventItem, LeadStatus, OrderStatus, Product, Settings } from "@/lib/types";
 
 async function guard() {
   if (!(await isAdmin())) redirect("/admin/login");
+  // showcase deployments are read-only: every save lands back on the dashboard with a notice
+  if (isReadOnly()) redirect("/admin?showcase=1");
 }
 const str = (fd: FormData, k: string) => String(fd.get(k) ?? "").trim();
 const num = (fd: FormData, k: string) => {

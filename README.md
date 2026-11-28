@@ -28,6 +28,7 @@ All content lives in `data/db.json`, a file-backed store (`src/lib/db.ts`). It i
 
 - **Edits in `/admin` apply straight away.** Every page renders per request.
 - **`npm run seed` rebuilds the catalogue** from the WordPress export in `research/raw/`. Warning: it also wipes all leads, orders and customers.
+- **Showcase / Vercel:** set `SHOWCASE=true`. The site is served read-only from `data/db.seed.json` (Vercel's filesystem is read-only); forms, checkout, sign-up and admin saves show a "showcase" notice instead of saving.
 - **The store needs one Node server with a persistent disk**, such as a VPS, Railway or Render with a volume. It will not work on serverless hosting. To scale out, replace the two functions in `src/lib/db.ts` with Postgres; nothing else reads the file.
 - **Product images are still served from `smithsbd.com/wp-content/uploads`.** Move them to your own storage or CDN before switching off WordPress.
 

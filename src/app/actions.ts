@@ -2,7 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
-import { readDB, writeDB, uid } from "@/lib/db";
+import { readDB, writeDB, uid, StorageError } from "@/lib/db";
 import { REQUIRED, type FormState } from "@/lib/forms";
 import { isBDPhone, isEmail } from "@/lib/format";
 import { CUSTOMER_COOKIE, checkPassword, clearSession, getSession, hashPassword, setSession } from "@/lib/auth";
@@ -40,6 +40,7 @@ export async function submitLead(_prev: FormState, fd: FormData): Promise<FormSt
   if (Object.keys(errors).length) return { ok: false, errors, message: "Please check the highlighted fields." };
 
   const { name, phone, email = "", company, ...rest } = fields;
+  try {
   await writeDB((db) => {
     db.leads.unshift({
       id: uid(),
@@ -55,6 +56,10 @@ export async function submitLead(_prev: FormState, fd: FormData): Promise<FormSt
       createdAt: new Date().toISOString(),
     });
   });
+  } catch (e) {
+    if (e instanceof StorageError) return { ok: false, message: e.message };
+    throw e;
+  }
   const replies: Partial<Record<LeadType, string>> = {
     product_quote: "Quote request received. Our sales team will call you within one working day with pricing.",
     training: "Booking received. We’ll call to confirm your date and seat.",
@@ -110,7 +115,9 @@ export async function placeOrder(_prev: CheckoutState, fd: FormData): Promise<Ch
   const shipping = freeShippingOver > 0 && subtotal >= freeShippingOver ? 0 : shippingFlatRate;
   const customerId = await getSession(CUSTOMER_COOKIE);
   const now = new Date().toISOString();
-  const order = await writeDB((d) => {
+  let order: Order;
+  try {
+  order = await writeDB((d) => {
     const o: Order = {
       id: uid(),
       number: 10000 + d.orders.length + 1,
@@ -128,6 +135,10 @@ export async function placeOrder(_prev: CheckoutState, fd: FormData): Promise<Ch
     d.orders.unshift(o);
     return o;
   });
+  } catch (e) {
+    if (e instanceof StorageError) return { ok: false, message: e.message };
+    throw e;
+  }
   redirect(`/order-received/${order.id}?placed=1`);
 }
 
@@ -145,9 +156,14 @@ export async function registerCustomer(_prev: FormState, fd: FormData): Promise<
   if (readDB().customers.some((x) => x.email === email)) errors.email = "An account with this email exists — log in instead";
   if (Object.keys(errors).length) return { ok: false, errors };
   const id = uid();
-  await writeDB((d) => {
-    d.customers.push({ id, name, email, phone, passwordHash: hashPassword(password), createdAt: new Date().toISOString() });
-  });
+  try {
+    await writeDB((d) => {
+      d.customers.push({ id, name, email, phone, passwordHash: hashPassword(password), createdAt: new Date().toISOString() });
+    });
+  } catch (e) {
+    if (e instanceof StorageError) return { ok: false, message: e.message };
+    throw e;
+  }
   await setSession(CUSTOMER_COOKIE, id, 30);
   redirect("/my-account");
 }

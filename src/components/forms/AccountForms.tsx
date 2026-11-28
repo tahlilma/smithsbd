@@ -42,6 +42,11 @@ export function AccountForms() {
         <F id="rg-email" name="email" type="email" label="Email" autoComplete="email" err={reg.errors?.email} required />
         <F id="rg-phone" name="phone" type="tel" label="Mobile number (optional)" autoComplete="tel" err={reg.errors?.phone} />
         <F id="rg-pw" name="password" type="password" label="Password (8+ characters)" autoComplete="new-password" err={reg.errors?.password} required />
+        {reg.message && (
+          <p className="field-error" role="alert">
+            {reg.message}
+          </p>
+        )}
         <button className="btn btn-ghost" disabled={rp}>
           {rp ? "Creating…" : "Create account"}
         </button>
