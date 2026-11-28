@@ -1,0 +1,100 @@
+[
+ {
+  "id": 176,
+  "name": "Astoria",
+  "slug": "astoria",
+  "description": "",
+  "parent": 0,
+  "count": 10,
+  "image": {
+   "id": 16180,
+   "src": "https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo.png",
+   "thumbnail": "https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-430x239.png",
+   "srcset": "https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo.png 900w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-430x239.png 430w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-150x83.png 150w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-700x389.png 700w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-400x222.png 400w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-768x427.png 768w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-860x478.png 860w",
+   "sizes": "(max-width: 900px) 100vw, 900px",
+   "thumbnail_srcset": "https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-430x239.png 430w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-150x83.png 150w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-700x389.png 700w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-400x222.png 400w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-768x427.png 768w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo-860x478.png 860w, https://smithsbd.com/wp-content/uploads/2025/03/astoria-vector-logo.png 900w",
+   "thumbnail_sizes": "(max-width: 430px) 100vw, 430px",
+   "name": "astoria-vector-logo",
+   "alt": ""
+  },
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/astoria/"
+ },
+ {
+  "id": 218,
+  "name": "Ceado",
+  "slug": "ceado",
+  "description": "",
+  "parent": 0,
+  "count": 3,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/ceado/"
+ },
+ {
+  "id": 220,
+  "name": "DG Lab",
+  "slug": "dg-lab",
+  "description": "",
+  "parent": 0,
+  "count": 2,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/dg-lab/"
+ },
+ {
+  "id": 214,
+  "name": "Fiorenzato",
+  "slug": "fiorenzato",
+  "description": "",
+  "parent": 0,
+  "count": 1,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/fiorenzato/"
+ },
+ {
+  "id": 216,
+  "name": "Gemilai",
+  "slug": "gemilai",
+  "description": "",
+  "parent": 0,
+  "count": 4,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/gemilai/"
+ },
+ {
+  "id": 387,
+  "name": "Malkonig",
+  "slug": "malkonig",
+  "description": "",
+  "parent": 0,
+  "count": 2,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/malkonig/"
+ },
+ {
+  "id": 211,
+  "name": "Otto",
+  "slug": "otto",
+  "description": "",
+  "parent": 0,
+  "count": 1,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/otto/"
+ },
+ {
+  "id": 225,
+  "name": "Rocket",
+  "slug": "rocket",
+  "description": "",
+  "parent": 0,
+  "count": 2,
+  "image": null,
+  "review_count": 0,
+  "permalink": "https://smithsbd.com/brand/rocket/"
+ }
+]

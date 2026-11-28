@@ -1,0 +1,317 @@
+[
+ {
+  "id": 8,
+  "name": "Acidity",
+  "taxonomy": "pa_acidity",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 5,
+  "name": "Aroma",
+  "taxonomy": "pa_aroma",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 30,
+  "name": "Average Output",
+  "taxonomy": "pa_average-output",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 0
+ },
+ {
+  "id": 6,
+  "name": "Balance",
+  "taxonomy": "pa_balance",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 9,
+  "name": "Body",
+  "taxonomy": "pa_body",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 4,
+  "name": "Body(Grunge)",
+  "taxonomy": "pa_bodygrunge",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 6
+ },
+ {
+  "id": 16,
+  "name": "Boiler Size",
+  "taxonomy": "pa_boiler-size",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 16
+ },
+ {
+  "id": 1,
+  "name": "Brand",
+  "taxonomy": "pa_brand",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 10
+ },
+ {
+  "id": 28,
+  "name": "Burrs",
+  "taxonomy": "pa_burrs",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 3
+ },
+ {
+  "id": 13,
+  "name": "Color",
+  "taxonomy": "pa_color",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 5
+ },
+ {
+  "id": 18,
+  "name": "Control Type",
+  "taxonomy": "pa_control-type",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 3
+ },
+ {
+  "id": 21,
+  "name": "Depth",
+  "taxonomy": "pa_depth",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 14
+ },
+ {
+  "id": 34,
+  "name": "Display",
+  "taxonomy": "pa_display",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 2
+ },
+ {
+  "id": 17,
+  "name": "Features",
+  "taxonomy": "pa_features",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 5
+ },
+ {
+  "id": 33,
+  "name": "Grinding Adjustment Type",
+  "taxonomy": "pa_grinding-adjustment-type",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 1
+ },
+ {
+  "id": 35,
+  "name": "Grinding Capacity",
+  "taxonomy": "pa_grinding-capacity",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 2
+ },
+ {
+  "id": 31,
+  "name": "Gross Weight",
+  "taxonomy": "pa_gross-weight",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 15,
+  "name": "Group",
+  "taxonomy": "pa_group",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 3
+ },
+ {
+  "id": 27,
+  "name": "Heat Capacity",
+  "taxonomy": "pa_heat-capacity",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 1
+ },
+ {
+  "id": 19,
+  "name": "Height",
+  "taxonomy": "pa_height",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 15
+ },
+ {
+  "id": 32,
+  "name": "Hopper",
+  "taxonomy": "pa_hopper",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 2
+ },
+ {
+  "id": 14,
+  "name": "Machine Type",
+  "taxonomy": "pa_machine-type",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 22,
+  "name": "Net Weight",
+  "taxonomy": "pa_net-weight",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 15
+ },
+ {
+  "id": 10,
+  "name": "Number of burners",
+  "taxonomy": "pa_number-of-burners",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 1
+ },
+ {
+  "id": 11,
+  "name": "On wheels",
+  "taxonomy": "pa_on-wheels",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 1
+ },
+ {
+  "id": 25,
+  "name": "Power",
+  "taxonomy": "pa_power",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 14
+ },
+ {
+  "id": 3,
+  "name": "Roast level",
+  "taxonomy": "pa_roast-level",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 29,
+  "name": "Rpm",
+  "taxonomy": "pa_rpm",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 0
+ },
+ {
+  "id": 2,
+  "name": "Size",
+  "taxonomy": "pa_size",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 10
+ },
+ {
+  "id": 7,
+  "name": "Sweetness",
+  "taxonomy": "pa_sweetness",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 24,
+  "name": "Voltage",
+  "taxonomy": "pa_voltage",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 4
+ },
+ {
+  "id": 12,
+  "name": "Warm up time",
+  "taxonomy": "pa_warm-up-time",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 1
+ },
+ {
+  "id": 26,
+  "name": "Water Steam Wands",
+  "taxonomy": "pa_water-steam-wands",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 1
+ },
+ {
+  "id": 23,
+  "name": "Weight",
+  "taxonomy": "pa_weight",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 5
+ },
+ {
+  "id": 20,
+  "name": "Width",
+  "taxonomy": "pa_width",
+  "type": "select",
+  "order": "menu_order",
+  "has_archives": false,
+  "count": 17
+ }
+]

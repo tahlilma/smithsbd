@@ -1,0 +1,2032 @@
+[
+ {
+  "id": 176,
+  "count": 10,
+  "description": "",
+  "link": "https://smithsbd.com/brand/astoria/",
+  "name": "Astoria",
+  "slug": "astoria",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Astoria Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/astoria/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Astoria Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/astoria/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/astoria\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/astoria\\/\",\"name\":\"Astoria Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/astoria\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/astoria\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Astoria\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Astoria Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/astoria/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Astoria Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/astoria/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/astoria/",
+      "url": "https://smithsbd.com/brand/astoria/",
+      "name": "Astoria Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/astoria/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/astoria/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Astoria"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/176",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=176"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 218,
+  "count": 3,
+  "description": "",
+  "link": "https://smithsbd.com/brand/ceado/",
+  "name": "Ceado",
+  "slug": "ceado",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Ceado Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/ceado/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Ceado Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/ceado/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/ceado\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/ceado\\/\",\"name\":\"Ceado Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/ceado\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/ceado\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Ceado\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Ceado Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/ceado/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Ceado Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/ceado/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/ceado/",
+      "url": "https://smithsbd.com/brand/ceado/",
+      "name": "Ceado Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/ceado/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/ceado/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Ceado"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/218",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=218"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 177,
+  "count": 0,
+  "description": "",
+  "link": "https://smithsbd.com/brand/cime/",
+  "name": "Cime",
+  "slug": "cime",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Cime Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/cime/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Cime Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/cime/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/cime\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/cime\\/\",\"name\":\"Cime Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/cime\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/cime\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Cime\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Cime Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/cime/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Cime Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/cime/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/cime/",
+      "url": "https://smithsbd.com/brand/cime/",
+      "name": "Cime Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/cime/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/cime/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cime"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/177",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=177"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 220,
+  "count": 2,
+  "description": "",
+  "link": "https://smithsbd.com/brand/dg-lab/",
+  "name": "DG Lab",
+  "slug": "dg-lab",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>DG Lab Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/dg-lab/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"DG Lab Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/dg-lab/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/dg-lab\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/dg-lab\\/\",\"name\":\"DG Lab Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/dg-lab\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/dg-lab\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"DG Lab\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "DG Lab Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/dg-lab/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "DG Lab Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/dg-lab/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/dg-lab/",
+      "url": "https://smithsbd.com/brand/dg-lab/",
+      "name": "DG Lab Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/dg-lab/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/dg-lab/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "DG Lab"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/220",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=220"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 179,
+  "count": 0,
+  "description": "",
+  "link": "https://smithsbd.com/brand/faema/",
+  "name": "Faema",
+  "slug": "faema",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Faema Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/faema/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Faema Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/faema/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/faema\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/faema\\/\",\"name\":\"Faema Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/faema\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/faema\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Faema\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Faema Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/faema/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Faema Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/faema/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/faema/",
+      "url": "https://smithsbd.com/brand/faema/",
+      "name": "Faema Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/faema/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/faema/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Faema"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/179",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=179"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 214,
+  "count": 1,
+  "description": "",
+  "link": "https://smithsbd.com/brand/fiorenzato/",
+  "name": "Fiorenzato",
+  "slug": "fiorenzato",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Fiorenzato Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/fiorenzato/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Fiorenzato Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/fiorenzato/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/fiorenzato\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/fiorenzato\\/\",\"name\":\"Fiorenzato Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/fiorenzato\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/fiorenzato\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Fiorenzato\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Fiorenzato Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/fiorenzato/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Fiorenzato Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/fiorenzato/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/fiorenzato/",
+      "url": "https://smithsbd.com/brand/fiorenzato/",
+      "name": "Fiorenzato Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/fiorenzato/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/fiorenzato/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Fiorenzato"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/214",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=214"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 180,
+  "count": 0,
+  "description": "",
+  "link": "https://smithsbd.com/brand/gaggia/",
+  "name": "Gaggia",
+  "slug": "gaggia",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Gaggia Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/gaggia/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Gaggia Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/gaggia/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/gaggia\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/gaggia\\/\",\"name\":\"Gaggia Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/gaggia\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/gaggia\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Gaggia\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Gaggia Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/gaggia/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Gaggia Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/gaggia/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/gaggia/",
+      "url": "https://smithsbd.com/brand/gaggia/",
+      "name": "Gaggia Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/gaggia/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/gaggia/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Gaggia"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/180",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=180"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 216,
+  "count": 4,
+  "description": "",
+  "link": "https://smithsbd.com/brand/gemilai/",
+  "name": "Gemilai",
+  "slug": "gemilai",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Gemilai Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/gemilai/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Gemilai Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/gemilai/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/gemilai\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/gemilai\\/\",\"name\":\"Gemilai Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/gemilai\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/gemilai\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Gemilai\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Gemilai Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/gemilai/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Gemilai Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/gemilai/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/gemilai/",
+      "url": "https://smithsbd.com/brand/gemilai/",
+      "name": "Gemilai Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/gemilai/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/gemilai/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Gemilai"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/216",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=216"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 181,
+  "count": 0,
+  "description": "",
+  "link": "https://smithsbd.com/brand/jetinno/",
+  "name": "Jetinno",
+  "slug": "jetinno",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Jetinno Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/jetinno/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Jetinno Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/jetinno/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/jetinno\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/jetinno\\/\",\"name\":\"Jetinno Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/jetinno\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/jetinno\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Jetinno\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Jetinno Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/jetinno/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Jetinno Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/jetinno/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/jetinno/",
+      "url": "https://smithsbd.com/brand/jetinno/",
+      "name": "Jetinno Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/jetinno/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/jetinno/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Jetinno"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/181",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=181"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 387,
+  "count": 2,
+  "description": "",
+  "link": "https://smithsbd.com/brand/malkonig/",
+  "name": "Malkonig",
+  "slug": "malkonig",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Malkonig Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/malkonig/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Malkonig Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/malkonig/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/malkonig\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/malkonig\\/\",\"name\":\"Malkonig Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/malkonig\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/malkonig\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Malkonig\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Malkonig Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/malkonig/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Malkonig Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/malkonig/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/malkonig/",
+      "url": "https://smithsbd.com/brand/malkonig/",
+      "name": "Malkonig Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/malkonig/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/malkonig/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Malkonig"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/387",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=387"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 211,
+  "count": 1,
+  "description": "",
+  "link": "https://smithsbd.com/brand/otto/",
+  "name": "Otto",
+  "slug": "otto",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Otto Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/otto/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Otto Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/otto/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/otto\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/otto\\/\",\"name\":\"Otto Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/otto\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/otto\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Otto\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Otto Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/otto/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Otto Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/otto/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/otto/",
+      "url": "https://smithsbd.com/brand/otto/",
+      "name": "Otto Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/otto/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/otto/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Otto"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/211",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=211"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 225,
+  "count": 2,
+  "description": "",
+  "link": "https://smithsbd.com/brand/rocket/",
+  "name": "Rocket",
+  "slug": "rocket",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Rocket Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/rocket/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Rocket Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/rocket/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/rocket\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/rocket\\/\",\"name\":\"Rocket Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/rocket\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/rocket\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Rocket\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Rocket Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/rocket/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Rocket Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/rocket/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/rocket/",
+      "url": "https://smithsbd.com/brand/rocket/",
+      "name": "Rocket Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/rocket/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/rocket/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Rocket"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/225",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=225"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 182,
+  "count": 0,
+  "description": "",
+  "link": "https://smithsbd.com/brand/rok/",
+  "name": "Rok",
+  "slug": "rok",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Rok Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/rok/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Rok Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/rok/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/rok\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/rok\\/\",\"name\":\"Rok Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/rok\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/rok\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Rok\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Rok Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/rok/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Rok Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/rok/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/rok/",
+      "url": "https://smithsbd.com/brand/rok/",
+      "name": "Rok Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/rok/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/rok/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Rok"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/182",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=182"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 178,
+  "count": 0,
+  "description": "",
+  "link": "https://smithsbd.com/brand/victoria-arduino/",
+  "name": "Victoria Arduino",
+  "slug": "victoria-arduino",
+  "taxonomy": "product_brand",
+  "parent": 0,
+  "meta": [],
+  "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Victoria Arduino Archives - Smith&#039;s</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://smithsbd.com/brand/victoria-arduino/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Victoria Arduino Archives - Smith&#039;s\" />\n<meta property=\"og:url\" content=\"https://smithsbd.com/brand/victoria-arduino/\" />\n<meta property=\"og:site_name\" content=\"Smith&#039;s\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/victoria-arduino\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/brand\\/victoria-arduino\\/\",\"name\":\"Victoria Arduino Archives - Smith&#039;s\",\"isPartOf\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/victoria-arduino\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/smithsbd.com\\/brand\\/victoria-arduino\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/smithsbd.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Victoria Arduino\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/smithsbd.com\\/#website\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"name\":\"Smith's\",\"description\":\"A HoReCa Solutions provider to the F&amp;B Industry.\",\"publisher\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/smithsbd.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/smithsbd.com\\/#organization\",\"name\":\"Smith's\",\"url\":\"https:\\/\\/smithsbd.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"contentUrl\":\"https:\\/\\/smithsbd.com\\/wp-content\\/uploads\\/2022\\/09\\/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png\",\"width\":110,\"height\":50,\"caption\":\"Smith's\"},\"image\":{\"@id\":\"https:\\/\\/smithsbd.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/smithsdesigns\"]}]}</script>\n<!-- / Yoast SEO plugin. -->",
+  "yoast_head_json": {
+   "title": "Victoria Arduino Archives - Smith&#039;s",
+   "robots": {
+    "index": "index",
+    "follow": "follow",
+    "max-snippet": "max-snippet:-1",
+    "max-image-preview": "max-image-preview:large",
+    "max-video-preview": "max-video-preview:-1"
+   },
+   "canonical": "https://smithsbd.com/brand/victoria-arduino/",
+   "og_locale": "en_US",
+   "og_type": "article",
+   "og_title": "Victoria Arduino Archives - Smith&#039;s",
+   "og_url": "https://smithsbd.com/brand/victoria-arduino/",
+   "og_site_name": "Smith&#039;s",
+   "twitter_card": "summary_large_image",
+   "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://smithsbd.com/brand/victoria-arduino/",
+      "url": "https://smithsbd.com/brand/victoria-arduino/",
+      "name": "Victoria Arduino Archives - Smith&#039;s",
+      "isPartOf": {
+       "@id": "https://smithsbd.com/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://smithsbd.com/brand/victoria-arduino/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://smithsbd.com/brand/victoria-arduino/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://smithsbd.com/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Victoria Arduino"
+       }
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://smithsbd.com/#website",
+      "url": "https://smithsbd.com/",
+      "name": "Smith's",
+      "description": "A HoReCa Solutions provider to the F&amp;B Industry.",
+      "publisher": {
+       "@id": "https://smithsbd.com/#organization"
+      },
+      "potentialAction": [
+       {
+        "@type": "SearchAction",
+        "target": {
+         "@type": "EntryPoint",
+         "urlTemplate": "https://smithsbd.com/?s={search_term_string}"
+        },
+        "query-input": {
+         "@type": "PropertyValueSpecification",
+         "valueRequired": true,
+         "valueName": "search_term_string"
+        }
+       }
+      ],
+      "inLanguage": "en-US"
+     },
+     {
+      "@type": "Organization",
+      "@id": "https://smithsbd.com/#organization",
+      "name": "Smith's",
+      "url": "https://smithsbd.com/",
+      "logo": {
+       "@type": "ImageObject",
+       "inLanguage": "en-US",
+       "@id": "https://smithsbd.com/#/schema/logo/image/",
+       "url": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "contentUrl": "https://smithsbd.com/wp-content/uploads/2022/09/ddd@300x-ps7kbrng0kmfsdch9515lsejulcub2pnlt55knylpw.png",
+       "width": 110,
+       "height": 50,
+       "caption": "Smith's"
+      },
+      "image": {
+       "@id": "https://smithsbd.com/#/schema/logo/image/"
+      },
+      "sameAs": [
+       "https://www.facebook.com/smithsdesigns"
+      ]
+     }
+    ]
+   }
+  },
+  "_links": {
+   "self": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand/178",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product_brand"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/taxonomies/product_brand"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://smithsbd.com/wp-json/wp/v2/product?product_brand=178"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]
