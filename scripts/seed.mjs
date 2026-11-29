@@ -209,7 +209,31 @@ for (const s of ["astoria-hollywood", "faema-e98up-a-2-espresso-machine", "victo
   if (p) p.featured = true;
 }
 
-const LOGOS = {"astoria":"/brands/astoria.png","gaggia":"/brands/gaggia.png","rok":"/brands/rok.svg","catcher-gourmet":"/brands/catcher-gourmet.png","victoria-arduino":"/brands/victoria-arduino.png","cime":"/brands/cime.png","jetinno":"/brands/jetinno.png","davinci-gourmet":"/brands/davinci-gourmet.png"};
+// local copies: the 8 the original site used, plus the rest taken from each maker's own site (Faema from Wikimedia Commons).
+// Otto has no published logo, so it renders as its name.
+const LOGOS = {
+  "astoria": "/brands/astoria.png",
+  "gaggia": "/brands/gaggia.png",
+  "rok": "/brands/rok.svg",
+  "catcher-gourmet": "/brands/catcher-gourmet.png",
+  "victoria-arduino": "/brands/victoria-arduino.png",
+  "cime": "/brands/cime.png",
+  "jetinno": "/brands/jetinno.png",
+  "davinci-gourmet": "/brands/davinci-gourmet.png",
+  "faema": "/brands/faema.svg",
+  "rocket": "/brands/rocket.svg",
+  "mazzer": "/brands/mazzer.svg",
+  "ceado": "/brands/ceado.svg",
+  "dr-coffee": "/brands/dr-coffee.svg",
+  "fiorenzato": "/brands/fiorenzato.png",
+  "malkonig": "/brands/malkonig.png",
+  "gemilai": "/brands/gemilai.png",
+  "wpm": "/brands/wpm.png",
+  "xlvi": "/brands/xlvi.png",
+  "dg-lab": "/brands/dg-lab.png",
+  "jtc": "/brands/jtc.png",
+  "kaleido": "/brands/kaleido.png",
+};
 const brands = brandDefs.map(([slug, name, country, catSlugsB, banner]) => {
   const c = cats.find((x) => catSlugsB.includes(x.slug) && x.description);
   return {

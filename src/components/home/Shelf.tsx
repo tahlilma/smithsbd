@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import type { Card } from "@/lib/catalog";
 import { ProductGrid } from "@/components/shop/ProductCard";
+import { MakerLogo } from "@/components/MakerLogo";
 
 export type ShelfTab = { key: string; label: string; logo?: string | null; sub: string; href: string; more: string; items: Card[] };
 
@@ -27,7 +28,9 @@ export function Shelf({ tabs, label }: { tabs: ShelfTab[]; label: string }) {
               className={`group relative flex h-16 flex-col justify-center pr-9 text-left transition-colors ${n === i ? "text-ink" : "text-ink-3 hover:text-ink"}`}
             >
               {x.logo ? (
-                <img src={x.logo} alt={x.label} className={`h-6 max-w-[104px] object-contain object-left mix-blend-multiply transition-opacity ${n === i ? "" : "opacity-45 grayscale group-hover:opacity-80"}`} />
+                <span className={`flex h-8 items-center transition-opacity duration-300 ${n === i ? "" : "opacity-35 group-hover:opacity-75"}`}>
+                  <MakerLogo src={x.logo} alt={x.label} h={18} max={112} tone="ink" />
+                </span>
               ) : (
                 <span className="text-[17px] leading-none font-semibold tracking-tight">{x.label}</span>
               )}

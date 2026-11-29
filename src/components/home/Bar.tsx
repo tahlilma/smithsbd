@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Split } from "@/components/Split";
+import { MakerLogo } from "@/components/MakerLogo";
 import { bar, BAR_STAGES } from "@/components/three/state";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -209,11 +210,11 @@ export function Bar({ stations, services, makers }: { stations: Station[]; servi
                     {[0, 1].map((k) =>
                       makers.map((m) => (
                         <li key={k + m.slug} className="shrink-0 px-6" aria-hidden={k === 1 || undefined}>
-                          <Link href={m.href} tabIndex={k === 1 ? -1 : undefined} className="flex h-9 items-center opacity-55 transition-opacity hover:opacity-100">
+                          <Link href={m.href} tabIndex={k === 1 ? -1 : undefined} title={m.name} className="flex h-10 items-center opacity-55 transition-opacity hover:opacity-100">
                             {m.logo ? (
-                              <img src={m.logo} alt={m.name} className="max-h-6 max-w-[120px] object-contain brightness-0 invert" />
+                              <MakerLogo src={m.logo} alt={m.name} h={19} max={128} />
                             ) : (
-                              <span className="text-[17px] font-semibold tracking-tight whitespace-nowrap text-white">{m.name}</span>
+                              <span className="text-[15px] font-semibold tracking-[0.14em] whitespace-nowrap text-white uppercase">{m.name}</span>
                             )}
                           </Link>
                         </li>
@@ -245,11 +246,15 @@ export function Bar({ stations, services, makers }: { stations: Station[]; servi
                   {s.makers.length > 0 && (
                     <div className="mt-4 border-t border-white/10 pt-3 lg:mt-7 lg:pt-5">
                       <p className="eyebrow text-white/40 max-lg:hidden">{s.tag ? "Also at this station" : "Makers at this station"}</p>
-                      <ul className="no-bar -mx-[var(--gutter)] flex gap-x-5 gap-y-1.5 overflow-x-auto px-[var(--gutter)] whitespace-nowrap lg:mx-0 lg:mt-2.5 lg:flex-wrap lg:overflow-visible lg:px-0">
+                      <ul className="no-bar -mx-[var(--gutter)] flex items-center gap-x-7 gap-y-1 overflow-x-auto px-[var(--gutter)] whitespace-nowrap lg:mx-0 lg:mt-3 lg:flex-wrap lg:gap-x-7 lg:overflow-visible lg:px-0">
                         {s.makers.map((m) => (
-                          <li key={m.slug}>
-                            <Link href={m.href} className="text-[14px] font-medium text-white/85 transition-colors hover:text-[#ffd9a8] lg:text-[15px]">
-                              {m.name}
+                          <li key={m.slug} className="shrink-0">
+                            <Link href={m.href} title={m.name} className="flex h-10 items-center opacity-70 transition-opacity duration-300 hover:opacity-100 focus-visible:opacity-100">
+                              {m.logo ? (
+                                <MakerLogo src={m.logo} alt={m.name} h={19} max={124} />
+                              ) : (
+                                <span className="text-[15px] font-semibold tracking-[0.14em] text-white uppercase">{m.name}</span>
+                              )}
                             </Link>
                           </li>
                         ))}
