@@ -55,7 +55,7 @@ function fitText(g: CanvasRenderingContext2D, text: string, font: (px: number) =
 }
 
 /** One instanced draw call for a row of identical parts (grill slats, knurls). */
-function Repeat({ positions, rotationsY, material, children }: { positions: [number, number, number][]; rotationsY?: number[]; material: THREE.Material; children: React.ReactNode }) {
+export function Repeat({ positions, rotationsY, material, children }: { positions: [number, number, number][]; rotationsY?: number[]; material: THREE.Material; children: React.ReactNode }) {
   const ref = useRef<THREE.InstancedMesh>(null);
   useLayoutEffect(() => {
     const o = new THREE.Object3D();

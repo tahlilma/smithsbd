@@ -12,12 +12,14 @@ export function Split({
   className = "",
   mode = "view",
   delay = 0,
+  id,
 }: {
   text: string;
   as?: "h1" | "h2" | "h3" | "p";
   className?: string;
   mode?: "load" | "view";
   delay?: number;
+  id?: string;
 }) {
   const ref = useRef<HTMLElement>(null);
   const [inView, setIn] = useState(false);
@@ -66,7 +68,7 @@ export function Split({
   });
   return createElement(
     as,
-    { ref, className: `split ${inView ? "is-in" : ""} ${className}`, style: { ["--d" as string]: `${delay}ms` }, "aria-label": text.replace(/\*/g, "") },
+    { ref, id, className: `split ${inView ? "is-in" : ""} ${className}`, style: { ["--d" as string]: `${delay}ms` }, "aria-label": text.replace(/\*/g, "") },
     <span aria-hidden="true">{children}</span>,
   );
 }
