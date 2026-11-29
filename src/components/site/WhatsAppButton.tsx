@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 import { WhatsAppIcon } from "@/components/Icon";
 import { whatsappHref } from "@/lib/format";
 
-/** Floating WhatsApp chat. On a product page the prefilled message names the product. */
-export function WhatsAppButton({ number, message }: { number: string; message: string }) {
+/** The prefilled WhatsApp message; on a product page it names the product. */
+export function useWhatsAppText(message: string) {
   const pathname = usePathname();
   const [text, setText] = useState(message);
   useEffect(() => {
@@ -15,12 +15,18 @@ export function WhatsAppButton({ number, message }: { number: string; message: s
       setText(title ? `Hi Smith’s, I’d like a price for the ${title}.` : message);
     } else setText(message);
   }, [pathname, message]);
+  return text;
+}
+
+/** Floating WhatsApp chat on desktop. On phones it lives in the bottom tab bar instead, so it never covers content. */
+export function WhatsAppButton({ number, message }: { number: string; message: string }) {
+  const text = useWhatsAppText(message);
   return (
     <a
       href={whatsappHref(number, text)}
       target="_blank"
       rel="noreferrer"
-      className="group fixed right-4 bottom-20 z-[60] flex h-14 items-center gap-0 overflow-hidden bg-[#1f9d55] text-white shadow-[0_12px_30px_-10px_rgba(0,0,0,.45)] transition-transform duration-300 hover:-translate-y-0.5 lg:right-6 lg:bottom-6"
+      className="group fixed right-6 bottom-6 z-[60] hidden h-14 items-center gap-0 overflow-hidden bg-[#1f9d55] text-white shadow-[0_12px_30px_-10px_rgba(0,0,0,.45)] transition-transform duration-300 hover:-translate-y-0.5 lg:flex"
       aria-label="Chat with Smith’s on WhatsApp"
     >
       <span className="flex h-14 w-14 items-center justify-center">

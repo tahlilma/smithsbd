@@ -45,6 +45,27 @@ html {
   background: var(--color-paper);
   color: var(--color-ink);
   -webkit-text-size-adjust: 100%;
+  /* the browser's grey tap flash fights our own press states */
+  -webkit-tap-highlight-color: transparent;
+}
+/* fire taps immediately (no double-tap-zoom wait) */
+a,
+button,
+summary,
+label,
+[role="button"] {
+  touch-action: manipulation;
+}
+/* controls are not text: a long-press shouldn't select their labels */
+button,
+summary,
+[role="button"],
+[role="tab"],
+.btn,
+.chip {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
 }
 html.lenis,
 html.lenis body {
@@ -88,7 +109,9 @@ img {
   width: 100%;
   max-width: var(--wrap);
   margin-inline: auto;
-  padding-inline: var(--gutter);
+  /* edge-to-edge under the notch in landscape, content kept clear of it */
+  padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--gutter), env(safe-area-inset-right, 0px));
 }
 .rule {
   border-top: 1px solid var(--color-line);
@@ -134,8 +157,10 @@ img {
 .on-dark .chip {
   border-color: rgb(255 255 255 / 0.25);
 }
-.on-dark .chip:hover {
-  border-color: var(--color-paper);
+@media (hover: hover) and (pointer: fine) {
+  .on-dark .chip:hover {
+    border-color: var(--color-paper);
+  }
 }
 .on-dark .chip.is-on,
 .on-dark .chip[aria-current="true"] {
@@ -259,14 +284,37 @@ img {
   white-space: nowrap;
   user-select: none;
 }
-.btn:hover {
-  transform: translateY(-2px);
-  --bg: var(--color-blue-2);
-  box-shadow:
-    inset 0 -2px 0 rgb(0 0 0 / 0.18),
-    0 10px 24px -12px rgb(13 84 161 / 0.7);
+/* hover only where there is a real pointer: on touch, a tapped element would keep its hover state */
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    transform: translateY(-2px);
+    --bg: var(--color-blue-2);
+    box-shadow:
+      inset 0 -2px 0 rgb(0 0 0 / 0.18),
+      0 10px 24px -12px rgb(13 84 161 / 0.7);
+  }
+  .btn:hover .arrow {
+    transform: translateX(4px);
+  }
+  .btn-ghost:hover {
+    --bg: var(--color-ink);
+    --fg: var(--color-paper);
+    box-shadow: none;
+  }
+  .on-dark .btn-ghost:hover,
+  .btn-ghost.light:hover {
+    --bg: var(--color-paper);
+    --fg: var(--color-ink);
+  }
+  .btn-light:hover {
+    --bg: #fff;
+  }
+  .btn-wa:hover {
+    --bg: #17824a;
+  }
 }
 .btn:active {
+  transition-duration: 0.1s;
   transform: translateY(1px);
   box-shadow: inset 0 1px 0 rgb(0 0 0 / 0.2);
 }
@@ -278,18 +326,10 @@ img {
 .btn .arrow {
   transition: transform 0.35s var(--ease-out-expo);
 }
-.btn:hover .arrow {
-  transform: translateX(4px);
-}
 .btn-ghost {
   --bg: transparent;
   --fg: var(--color-ink);
   border-color: var(--color-ink);
-  box-shadow: none;
-}
-.btn-ghost:hover {
-  --bg: var(--color-ink);
-  --fg: var(--color-paper);
   box-shadow: none;
 }
 .on-dark .btn-ghost,
@@ -297,23 +337,12 @@ img {
   --fg: var(--color-paper);
   border-color: rgb(244 239 230 / 0.6);
 }
-.on-dark .btn-ghost:hover,
-.btn-ghost.light:hover {
-  --bg: var(--color-paper);
-  --fg: var(--color-ink);
-}
 .btn-light {
   --bg: var(--color-paper);
   --fg: var(--color-ink);
 }
-.btn-light:hover {
-  --bg: #fff;
-}
 .btn-wa {
   --bg: #1f9d55;
-}
-.btn-wa:hover {
-  --bg: #17824a;
 }
 .btn-sm {
   min-height: 40px;
@@ -333,7 +362,6 @@ img {
   transition: background-size 0.45s var(--ease-out-expo);
   padding-bottom: 2px;
 }
-.link:hover,
 .link[aria-current="page"] {
   background-size: 100% 1px;
 }
@@ -342,8 +370,13 @@ img {
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
-.link-u:hover {
-  text-decoration-thickness: 2px;
+@media (hover: hover) and (pointer: fine) {
+  .link:hover {
+    background-size: 100% 1px;
+  }
+  .link-u:hover {
+    text-decoration-thickness: 2px;
+  }
 }
 
 /* chips */
@@ -358,10 +391,16 @@ img {
   transition:
     background-color 0.2s,
     border-color 0.2s,
-    color 0.2s;
+    color 0.2s,
+    transform 0.1s;
 }
-.chip:hover {
-  border-color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .chip:hover {
+    border-color: var(--color-ink);
+  }
+}
+.chip:active {
+  transform: scale(0.97);
 }
 .chip[aria-current="true"],
 .chip.is-on {
@@ -404,9 +443,6 @@ img {
   flex-direction: column;
   transition: transform 0.4s var(--ease-out-expo);
 }
-.pcard:hover {
-  transform: translateY(-2px);
-}
 .pcard .frame {
   position: relative;
   aspect-ratio: 1;
@@ -424,17 +460,27 @@ img {
     transform 0.7s var(--ease-out-expo),
     opacity 0.45s;
 }
-.pcard:hover .frame img {
-  transform: scale(1.03);
-}
 .pcard .frame img.alt {
   opacity: 0;
 }
-.pcard:hover .frame img.alt {
-  opacity: 1;
+@media (hover: hover) and (pointer: fine) {
+  .pcard:hover {
+    transform: translateY(-2px);
+  }
+  .pcard:hover .frame img {
+    transform: scale(1.03);
+  }
+  .pcard:hover .frame img.alt {
+    opacity: 1;
+  }
+  .pcard:hover .frame:has(img.alt) img:not(.alt) {
+    opacity: 0;
+  }
 }
-.pcard:hover .frame:has(img.alt) img:not(.alt) {
-  opacity: 0;
+/* touch: the photo answers the finger instead */
+.pcard .frame:active img {
+  transform: scale(0.985);
+  transition-duration: 0.12s;
 }
 .pcard .oos {
   filter: grayscale(0.6);
@@ -453,9 +499,11 @@ img {
   object-fit: cover;
   transition: transform 0.9s var(--ease-out-expo);
 }
-a:hover > .photo > img,
-.photo:hover > img {
-  transform: scale(1.03);
+@media (hover: hover) and (pointer: fine) {
+  a:hover > .photo > img,
+  .photo:hover > img {
+    transform: scale(1.03);
+  }
 }
 
 /* ───────── forms ───────── */
@@ -486,8 +534,22 @@ a:hover > .photo > img,
   border-radius: 0;
   appearance: none;
 }
-.input:hover {
-  border-color: rgb(14 27 44 / 0.3);
+@media (hover: hover) and (pointer: fine) {
+  .input:hover {
+    border-color: rgb(14 27 44 / 0.3);
+  }
+  .check:hover {
+    border-color: var(--color-ink);
+  }
+}
+/* iOS zooms into any field under 16px and never zooms back out */
+@media (pointer: coarse) {
+  .input,
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
 }
 .input:focus {
   outline: none;
@@ -529,9 +591,6 @@ select.input {
   cursor: pointer;
   transition: border-color 0.2s;
   font-size: 14px;
-}
-.check:hover {
-  border-color: var(--color-ink);
 }
 .check:has(input:checked) {
   border-color: var(--color-blue);
@@ -590,8 +649,10 @@ select.input {
   width: max-content;
   animation: marquee 40s linear infinite;
 }
-.marquee:hover {
-  animation-play-state: paused;
+@media (hover: hover) and (pointer: fine) {
+  .marquee:hover {
+    animation-play-state: paused;
+  }
 }
 @keyframes marquee {
   to {

@@ -290,7 +290,7 @@ function ServicesPanel({ courses }: { courses: { name: string; price: number }[]
 function MobileMenu({ menu, onClose, phone, phoneHref, onSearch }: { menu: MenuData; onClose: () => void; phone: string; phoneHref: string; onSearch: () => void }) {
   const [openCat, setOpenCat] = useState<string | null>(null);
   return (
-    <div className="fixed inset-0 z-[90] flex flex-col overflow-y-auto bg-paper" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent>
+    <div className="fixed inset-0 z-[90] flex flex-col overflow-y-auto overscroll-contain bg-paper pb-[env(safe-area-inset-bottom,0px)]" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent>
       <div className="wrap flex h-[var(--header-h)] shrink-0 items-center justify-between border-b border-line">
         <Logo height="36px" />
         <button onClick={onClose} className="flex h-11 w-11 items-center justify-center" aria-label="Close menu" aria-expanded="true">

@@ -17,21 +17,22 @@ export function SectionHead({ eyebrow, title, children, dark = false, id }: { ey
 export function Crumbs({ items }: { items: { name: string; href?: string }[] }) {
   return (
     <nav aria-label="Breadcrumb" className="font-mono text-[11.5px] tracking-wide text-ink-3 uppercase">
-      <ol className="flex flex-wrap items-center gap-2">
-        <li>
+      {/* phones: one line; the long product name truncates instead of wrapping the trail */}
+      <ol className="flex min-w-0 items-center gap-2 sm:flex-wrap">
+        <li className="shrink-0">
           <Link href="/" className="link">
             Home
           </Link>
         </li>
-        {items.map((it) => (
-          <li key={it.name} className="flex items-center gap-2">
+        {items.map((it, i) => (
+          <li key={it.name} className={`flex min-w-0 items-center gap-2 ${i === items.length - 1 ? "" : "shrink-0 max-sm:[&:nth-last-child(n+3)]:hidden"}`}>
             <span aria-hidden="true">/</span>
             {it.href ? (
-              <Link href={it.href} className="link">
+              <Link href={it.href} className="link whitespace-nowrap">
                 {it.name}
               </Link>
             ) : (
-              <span aria-current="page" className="text-ink">
+              <span aria-current="page" className="truncate text-ink">
                 {it.name}
               </span>
             )}

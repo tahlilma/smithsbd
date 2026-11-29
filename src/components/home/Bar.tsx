@@ -175,7 +175,7 @@ export function Bar({ stations, services, makers }: { stations: Station[]; servi
             <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-8">
                 <p className="eyebrow text-[#ffd9a8]/80" data-enter style={{ ["--d" as string]: intro === "skip" ? "0.1s" : "1.2s" }}>
-                  HoReCa solutions · Official distributor · Dhaka
+                  <span className="max-sm:hidden">HoReCa solutions · </span>Official distributor · Dhaka
                 </p>
                 <Split
                   as="h1"

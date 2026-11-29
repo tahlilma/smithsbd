@@ -73,7 +73,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
       <Footer settings={s} categories={top.map((c) => ({ name: c.name, href: categoryHref(c.slug) }))} />
       <CartDrawer shipping={s.shippingFlatRate} />
       <WhatsAppButton number={s.whatsappNumber} message={s.whatsappMessage} />
-      <MobileToolbar />
+      <MobileToolbar number={s.whatsappNumber} message={s.whatsappMessage} />
       <Analytics ga4={s.ga4} pixel={s.metaPixel} />
     </>
   );

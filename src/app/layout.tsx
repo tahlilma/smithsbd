@@ -14,7 +14,9 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: "/favicon-32.png", sizes: "32x32" }, { url: "/brand/favicon-192.png", sizes: "192x192" }], apple: "/brand/favicon-192.png" },
 };
 
-export const viewport: Viewport = { themeColor: "#0d54a1", width: "device-width", initialScale: 1 };
+// viewport-fit=cover lets fixed bars reach the screen edge; they pad themselves with env(safe-area-inset-*).
+// themeColor matches the blue top bar so the phone's status bar runs into it.
+export const viewport: Viewport = { themeColor: "#0d54a1", width: "device-width", initialScale: 1, viewportFit: "cover", interactiveWidget: "resizes-content" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

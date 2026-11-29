@@ -28,8 +28,8 @@ export function CategoryHero({
         {/* brand banners carry baked-in text, so the photo is softened into an ambient backdrop behind the title */}
         {image && <img src={image} alt="" className="absolute inset-0 -z-10 h-full w-full scale-110 object-cover object-right blur-[6px]" fetchPriority="high" />}
         <div className="absolute inset-0 -z-10 bg-[#091d35]/70" aria-hidden="true" />
-        <div className="wrap flex min-h-[300px] flex-col items-center justify-center py-14 text-center lg:min-h-[380px]">
-          {logo && <img src={logo} alt="" className="mb-5 h-12 w-auto max-w-[220px] object-contain brightness-0 invert" data-enter />}
+        <div className="wrap flex min-h-[220px] flex-col items-center justify-center py-10 text-center sm:min-h-[300px] sm:py-14 lg:min-h-[380px]">
+          {logo && <img src={logo} alt="" className="mb-4 h-10 w-auto max-w-[200px] object-contain brightness-0 invert sm:mb-5 sm:h-12 sm:max-w-[220px]" data-enter />}
           {eyebrow && (
             <p className="eyebrow text-sky" data-enter>
               {eyebrow}
@@ -39,9 +39,14 @@ export function CategoryHero({
             {title}
           </h1>
           {chips && chips.length > 0 && (
-            <ul className="mt-8 flex max-w-5xl flex-wrap justify-center gap-x-1 gap-y-1" data-enter style={{ ["--d" as string]: "0.35s" }}>
+            // phones: one swipeable row instead of five wrapped lines of links
+            <ul
+              className="no-bar -mx-[var(--gutter)] mt-6 flex gap-x-1 self-stretch overflow-x-auto px-[calc(var(--gutter)-12px)] [mask-image:linear-gradient(90deg,#000_88%,transparent)] sm:mx-0 sm:mt-8 sm:max-w-5xl sm:flex-wrap sm:justify-center sm:gap-y-1 sm:self-auto sm:overflow-visible sm:px-0 sm:[mask-image:none]"
+              data-enter
+              style={{ ["--d" as string]: "0.35s" }}
+            >
               {chips.map((c) => (
-                <li key={c.href}>
+                <li key={c.href} className="shrink-0">
                   <Link
                     href={c.href}
                     aria-current={c.on ? "true" : undefined}

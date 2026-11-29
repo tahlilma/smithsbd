@@ -21,6 +21,9 @@ const FILTERS = ["All", "Espresso machines", "Grinders", "Roasters", "Flavours",
 /** Every maker Smith’s distributes, as an index you can filter; hovering a row shows that maker’s work. */
 export function Makers({ rows }: { rows: MakerRow[] }) {
   const [f, setF] = useState<(typeof FILTERS)[number]>("All");
+  // phones: the first eight rows, then the rest on request (22 rows is three screens of scrolling)
+  const [all, setAll] = useState(false);
+  const FOLD = 8;
   const [hover, setHover] = useState<string | null>(null);
   const box = useRef<HTMLDivElement>(null);
   const list = useMemo(() => (f === "All" ? rows : rows.filter((r) => r.kinds.includes(f))), [rows, f]);
@@ -58,7 +61,7 @@ export function Makers({ rows }: { rows: MakerRow[] }) {
 
       <ul className="mt-10 grid border-t border-white/12 lg:grid-cols-2 lg:gap-x-14">
         {list.map((r, i) => (
-          <li key={r.slug} className="border-b border-white/12">
+          <li key={r.slug} className={`border-b border-white/12 ${!all && i >= FOLD ? "max-lg:hidden" : ""}`}>
             <Link
               href={"/brand/" + r.slug}
               onPointerEnter={() => setHover(r.slug)}
@@ -88,6 +91,11 @@ export function Makers({ rows }: { rows: MakerRow[] }) {
           </li>
         ))}
       </ul>
+      {!all && list.length > FOLD && (
+        <button onClick={() => setAll(true)} className="btn btn-ghost btn-block mt-6 lg:hidden">
+          Show all {list.length} makers
+        </button>
+      )}
 
       <div
         ref={box}

@@ -220,7 +220,7 @@ export default function Home() {
         <div className="wrap relative">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
             <div className="relative lg:col-span-6">
-              <div className="photo aspect-[4/5] sm:aspect-[16/11] lg:aspect-[4/5]">
+              <div className="photo aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/5]">
                 <img src={U + "2026/01/Coffee-Beans.jpg"} alt="Freshly roasted Smith’s coffee beans" loading="lazy" decoding="async" />
               </div>
               <p className="absolute right-4 bottom-4 left-4 flex justify-between bg-[#100b08]/80 px-4 py-3 text-[12px] text-white/75 backdrop-blur-md sm:right-auto sm:gap-10">
@@ -244,9 +244,12 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="mt-16 grid gap-5 text-ink sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
+          {/* phones: a swipeable row of bags (stacked, four cards were nearly three screens tall) */}
+          <div className="no-bar -mx-[var(--gutter)] mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-[var(--gutter)] px-[var(--gutter)] pb-2 text-ink sm:mx-0 sm:mt-16 sm:grid sm:snap-none sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 lg:mt-20 lg:grid-cols-4">
             {beans.map((b) => (
-              <BeanCard key={b.id} p={b} />
+              <div key={b.id} className="w-[80%] shrink-0 snap-start sm:w-auto [&>article]:h-full">
+                <BeanCard p={b} />
+              </div>
             ))}
           </div>
         </div>
@@ -326,7 +329,7 @@ export default function Home() {
               <ul className="marquee items-center [animation-duration:32s]">
                 {[0, 1].map((k) =>
                   db.partners.map((p) => (
-                    <li key={k + p.name} className="flex h-20 shrink-0 items-center px-8" aria-hidden={k === 1 || undefined}>
+                    <li key={k + p.name} className="flex h-16 shrink-0 items-center px-5 sm:h-20 sm:px-8" aria-hidden={k === 1 || undefined}>
                       <img src={p.logo} alt={p.name} loading="lazy" decoding="async" className="max-h-10 w-auto opacity-60 grayscale transition duration-500 hover:opacity-100 hover:grayscale-0" />
                     </li>
                   )),

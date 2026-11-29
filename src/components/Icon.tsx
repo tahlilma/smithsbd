@@ -46,6 +46,7 @@ const paths: Record<string, React.ReactNode> = {
   ),
   home: <path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z" />,
   grid: <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" />,
+  filter: <path d="M4 7h16M7 12h10M10 17h4" />,
 };
 
 export function Icon({ name, size = 20, className = "", stroke = 1.5 }: { name: keyof typeof paths | string; size?: number; className?: string; stroke?: number }) {

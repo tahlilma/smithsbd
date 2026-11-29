@@ -44,7 +44,7 @@ export function CartDrawer({ shipping }: { shipping: number }) {
           </div>
         ) : (
           <>
-            <ul className="flex-1 overflow-y-auto px-6" data-lenis-prevent>
+            <ul className="flex-1 overflow-y-auto overscroll-contain px-6" data-lenis-prevent>
               {lines.map((l) => (
                 <li key={l.key} className="flex gap-4 border-b border-line py-5">
                   <Link href={"/product/" + l.slug} className="h-20 w-20 shrink-0 bg-white">
@@ -66,7 +66,7 @@ export function CartDrawer({ shipping }: { shipping: number }) {
                 </li>
               ))}
             </ul>
-            <div className="space-y-3 border-t border-line px-6 py-5">
+            <div className="space-y-3 border-t border-line px-6 pt-5 pb-[calc(20px+env(safe-area-inset-bottom,0px))]">
               <div className="flex justify-between text-[14px]">
                 <span className="text-ink-2">Subtotal</span>
                 <span className="font-mono">{taka(subtotal)}</span>

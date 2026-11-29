@@ -52,8 +52,9 @@ export function ProductCard({ p, priority = false }: { p: Card; priority?: boole
           </Link>
         </h3>
         {p.note && <p className="mt-1 line-clamp-1 text-[13px] text-ink-2">{p.note}</p>}
-        <div className="mt-auto flex items-end justify-between gap-3 pt-3">
-          <p className="font-mono text-[13px]">
+        {/* two-up on phones: price and action stack instead of squeezing onto one line */}
+        <div className="mt-auto flex flex-col items-start gap-1.5 pt-3 sm:flex-row sm:items-end sm:justify-between sm:gap-3">
+          <p className="font-mono text-[13px] whitespace-nowrap">
             {p.pricingMode === "priced" && p.price ? (
               <>
                 {p.hasVariants && <span className="text-ink-3">from </span>}
@@ -66,13 +67,13 @@ export function ProductCard({ p, priority = false }: { p: Card; priority?: boole
           </p>
           {quickAdd ? (
             <button
-              className="link text-[12.5px] font-medium text-blue"
+              className="link -my-2 py-2 text-[12.5px] font-medium whitespace-nowrap text-blue"
               onClick={() => add({ productId: p.id, variantId: null, slug: p.slug, name: p.name, variant: null, price: p.price!, image: p.image?.thumb ?? null })}
             >
               Add to bag
             </button>
           ) : (
-            <Link href={href} className="link text-[12.5px] font-medium text-blue" tabIndex={-1}>
+            <Link href={href} className="link text-[12.5px] font-medium whitespace-nowrap text-blue" tabIndex={-1}>
               {p.pricingMode === "priced" ? "Choose size" : "Get a quote"}
             </Link>
           )}
